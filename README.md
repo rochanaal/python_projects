@@ -1,2 +1,2 @@
-# python_projects
-My python mini projects for placements
+#my first python project
+this is my practice project for learning python and github
